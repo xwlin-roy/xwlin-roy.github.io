@@ -1,15 +1,15 @@
 {
-  "citedby": 1815,
+  "citedby": 1841,
   "hindex": 13,
   "i10index": 14,
   "publications": {
     "Zv_rC0AAAAAJ:0EnyYjriUFMC": {
       "title": "{LLM-Fuzzer}: Scaling assessment of large language model jailbreaks",
-      "num_citations": 946
+      "num_citations": 961
     },
     "Zv_rC0AAAAAJ:WF5omc3nYNoC": {
       "title": "When chatgpt meets smart contract vulnerability detection: How far are we?",
-      "num_citations": 221
+      "num_citations": 227
     },
     "Zv_rC0AAAAAJ:IjCSPb-OGe4C": {
       "title": "Jn-saf: Precise and efficient ndk/jni-aware inter-language static analysis framework for security vetting of android applications with native code",
@@ -29,7 +29,7 @@
     },
     "Zv_rC0AAAAAJ:YOwf2qJgpHMC": {
       "title": "{MalGuard}: Towards {Real-Time}, Accurate, and Actionable Detection of Malicious Packages in {PyPI} Ecosystem",
-      "num_citations": 33
+      "num_citations": 35
     },
     "Zv_rC0AAAAAJ:MXK_kJrjxJIC": {
       "title": "Snopy: Bridging sample denoising with causal graph learning for effective vulnerability detection",
@@ -41,7 +41,7 @@
     },
     "Zv_rC0AAAAAJ:5nxA0vEk-isC": {
       "title": "Hyperion: Unveiling dapp inconsistencies using llm and dataflow-guided symbolic execution",
-      "num_citations": 25
+      "num_citations": 26
     },
     "Zv_rC0AAAAAJ:8k81kl-MbHgC": {
       "title": "Midas: Mining profitable exploits in on-chain smart contracts via feedback-driven fuzzing and differential analysis",
@@ -73,7 +73,7 @@
     },
     "Zv_rC0AAAAAJ:3fE2CSJIrl8C": {
       "title": "Scuzer: A Scheduling Optimization Fuzzer for TVM",
-      "num_citations": 5
+      "num_citations": 6
     },
     "Zv_rC0AAAAAJ:_FxGoFyzp5QC": {
       "title": "The best of both worlds: Integrating semantic features with expert features for smart contract vulnerability detection",
@@ -107,6 +107,10 @@
       "title": "DBAF: Dynamic Binary Analysis Framework and Its Applications",
       "num_citations": 2
     },
+    "Zv_rC0AAAAAJ:QIV2ME_5wuYC": {
+      "title": "Knowledge-Enhanced Agentic Vulnerability Repair",
+      "num_citations": 1
+    },
     "Zv_rC0AAAAAJ:Wp0gIr-vW9MC": {
       "title": "MAS-SZZ: Multi-Agentic SZZ Algorithm for Vulnerability-Inducing Commit Identification",
       "num_citations": 1
@@ -114,10 +118,6 @@
     "Zv_rC0AAAAAJ:_kc_bZDykSQC": {
       "title": "NLSaber: Enhancing Netlink Family Fuzzing via Automated Syscall Description Generation",
       "num_citations": 1
-    },
-    "Zv_rC0AAAAAJ:QIV2ME_5wuYC": {
-      "title": "Knowledge-Enhanced Agentic Vulnerability Repair",
-      "num_citations": 0
     },
     "Zv_rC0AAAAAJ:Se3iqnhoufwC": {
       "title": "HODOR: Reducing Attack Surface on Node.js via System Call Limitation",
