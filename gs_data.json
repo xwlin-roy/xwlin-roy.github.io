@@ -1,15 +1,15 @@
 {
-  "citedby": 1841,
+  "citedby": 1879,
   "hindex": 13,
   "i10index": 14,
   "publications": {
     "Zv_rC0AAAAAJ:0EnyYjriUFMC": {
       "title": "{LLM-Fuzzer}: Scaling assessment of large language model jailbreaks",
-      "num_citations": 961
+      "num_citations": 982
     },
     "Zv_rC0AAAAAJ:WF5omc3nYNoC": {
       "title": "When chatgpt meets smart contract vulnerability detection: How far are we?",
-      "num_citations": 227
+      "num_citations": 230
     },
     "Zv_rC0AAAAAJ:IjCSPb-OGe4C": {
       "title": "Jn-saf: Precise and efficient ndk/jni-aware inter-language static analysis framework for security vetting of android applications with native code",
@@ -17,23 +17,23 @@
     },
     "Zv_rC0AAAAAJ:LkGwnXOMwfcC": {
       "title": "Code is not natural language: Unlock the power of {Semantics-Oriented} graph representation for binary code similarity detection",
-      "num_citations": 116
+      "num_citations": 118
     },
     "Zv_rC0AAAAAJ:zYLM7Y9cAGgC": {
       "title": "APICraft: Fuzz Driver Generation for Closed-source SDK Libraries",
-      "num_citations": 86
+      "num_citations": 88
     },
     "Zv_rC0AAAAAJ:Tyk-4Ss8FVUC": {
       "title": "V-shuttle: Scalable and semantics-aware hypervisor virtual device fuzzing",
-      "num_citations": 57
+      "num_citations": 59
     },
     "Zv_rC0AAAAAJ:YOwf2qJgpHMC": {
       "title": "{MalGuard}: Towards {Real-Time}, Accurate, and Actionable Detection of Malicious Packages in {PyPI} Ecosystem",
-      "num_citations": 35
+      "num_citations": 36
     },
     "Zv_rC0AAAAAJ:MXK_kJrjxJIC": {
       "title": "Snopy: Bridging sample denoising with causal graph learning for effective vulnerability detection",
-      "num_citations": 31
+      "num_citations": 34
     },
     "Zv_rC0AAAAAJ:roLk4NBRz8UC": {
       "title": "DeFiWarder: Protecting DeFi apps from token leaking vulnerabilities",
@@ -49,7 +49,7 @@
     },
     "Zv_rC0AAAAAJ:eQOLeE2rZwMC": {
       "title": "HODOR: Shrinking Attack Surface on Node. js via System Call Limitation",
-      "num_citations": 17
+      "num_citations": 18
     },
     "Zv_rC0AAAAAJ:hqOjcs7Dif8C": {
       "title": "Smartoracle: Generating smart contract oracle via fine-grained invariant detection",
@@ -71,6 +71,10 @@
       "title": "Scavenger: Misuse error handling leading to QEMU/KVM escape",
       "num_citations": 8
     },
+    "Zv_rC0AAAAAJ:dhFuZR0502QC": {
+      "title": "DreamGuard: Efficient runtime guardrail for LLM agents via risk-aware world model",
+      "num_citations": 6
+    },
     "Zv_rC0AAAAAJ:3fE2CSJIrl8C": {
       "title": "Scuzer: A Scheduling Optimization Fuzzer for TVM",
       "num_citations": 6
@@ -78,10 +82,6 @@
     "Zv_rC0AAAAAJ:_FxGoFyzp5QC": {
       "title": "The best of both worlds: Integrating semantic features with expert features for smart contract vulnerability detection",
       "num_citations": 5
-    },
-    "Zv_rC0AAAAAJ:dhFuZR0502QC": {
-      "title": "DreamGuard: Efficient runtime guardrail for LLM agents via risk-aware world model",
-      "num_citations": 4
     },
     "Zv_rC0AAAAAJ:9ZlFYXVOiuMC": {
       "title": "ChainDelta: Automatic Patch-Based Exploit Generation for Ethereum with Fuzzing Agents",
@@ -93,7 +93,7 @@
     },
     "Zv_rC0AAAAAJ:4TOpqqG69KYC": {
       "title": "AePPollo: Automated Exploit Generation for Prototype Pollution Vulnerabilities in Node. js Application.",
-      "num_citations": 3
+      "num_citations": 4
     },
     "Zv_rC0AAAAAJ:mVmsd5A6BfQC": {
       "title": "Code Language Models for Security Patch Management: How Far Are We?",
